@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name" translatable="false">UsbCameraSample</string>
+
+    <string name="section_mode">Mode</string>
+    <string name="mode_liveness">Liveness</string>
+    <string name="mode_face_capture">FaceCapture</string>
+
+    <string name="section_liveness_type">Liveness type</string>
+    <string name="liveness_active">Active</string>
+    <string name="liveness_passive">Passive</string>
+    <string name="liveness_passive_blink">Blink</string>
+
+    <string name="section_orientation">Orientation</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape</string>
+
+    <string name="section_rotation">Rotation (USB)</string>
+    <string name="rotation_0">0</string>
+    <string name="rotation_90">90</string>
+    <string name="rotation_180">180</string>
+    <string name="rotation_270">270</string>
+
+    <string name="mirror">Mirror</string>
+
+    <string name="section_result">Result</string>
+    <string name="result_liveness_status">Liveness: %1$s</string>
+    <string name="result_face_capture_success">FaceCapture: success</string>
+    <string name="result_error">Error: %1$s</string>
+    <string name="error_select_orientation">Select Portrait and/or Landscape</string>
+
+    <string name="native_camera">Native Camera</string>
+    <string name="usb_camera">USB Camera</string>
+</resources>

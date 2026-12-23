@@ -30,6 +30,7 @@ There are several sample projects, see the details in the table below.
 | [Feature Delivery](FeatureDelivery)                                                  | Demonstrates how to optimize the application size by <a target="_blank" href="https://docs.regulaforensics.com/develop/doc-reader-sdk/mobile/optimization/android/feature-delivery/">loading modules in runtime</a> using Google's Play Feature Delivery.                                                      |
 | [Read mDL](ReadmDL)                                                                  | Demonstrates how to read mDL.                                                                                                                                                                                                                                                                                  |
 | [Web View](WebViewSample)                                                            | Demonstrates how to open Document Reader via a WebView                                                                                                                                                                                                                                                         |
+| [USB Sample](UsbCameraSample)                                                          | Demonstrates how to use Document Reader with external connected camera 
 
 ## Documentation
 
