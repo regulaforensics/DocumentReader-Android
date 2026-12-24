@@ -54,5 +54,5 @@ dependencies {
 
     implementation('com.regula.usb:api:8.5.+@aar')
 
-    implementation ('com.regula.documentreader.core:fullrfid:9.12.+@aar')
+    implementation ('com.regula.documentreader.core:fullrfid:9.13.+@aar')
 }
